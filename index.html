@@ -1,0 +1,1422 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cervecería Sangotay | Cerveza Artesanal de Alto del Carmen, Valle del Huasco</title>
+    <meta name="description" content="Cervecería Sangotay: Cerveza artesanal elaborada en Alto del Carmen, Huasco Alto. Inspirada en la fuerza del Cacique Sangotay y el entorno único del Valle del Huasco, Atacama, Chile.">
+    <meta name="keywords" content="Cerveza artesanal, Cervecería Sangotay, Alto del Carmen, Huasco Alto, Valle del Huasco, Atacama, Cerveza chilena, Cacique Sangotay">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="Cervecería Sangotay — Sabor que nace en nuestro Valle">
+    <meta property="og:description" content="Cerveza artesanal del corazón del Valle del Huasco. Sabor equilibrado e identidad ancestral en Alto del Carmen.">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        terracota: {
+                            DEFAULT: '#A6533B',
+                            dark: '#7A3824',
+                            light: '#C46D52'
+                        },
+                        amber: {
+                            gold: '#D48B28',
+                            dark: '#8C541E',
+                            glow: '#F2A93B'
+                        },
+                        andes: {
+                            blue: '#1E3A5F',
+                            sky: '#4A7C9D'
+                        },
+                        sangotay: {
+                            bg: '#120F0D',
+                            card: '#1C1814',
+                            cardHover: '#2A231D',
+                            cream: '#F9F4EB',
+                            muted: '#A89E90',
+                            border: '#3D3328'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #120F0D;
+            color: #F9F4EB;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .font-editorial {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* Subtle background noise texture */
+        .bg-grain {
+            background-image: radial-gradient(rgba(212, 139, 40, 0.06) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+
+        /* Diaguita Geometric SVG Pattern Overlay */
+        .bg-diaguita-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d48b28' fill-opacity='0.08' fill-rule='evenodd'%3E%3Cpath d='M0 20L20 0L40 20L20 40zM20 12L28 20L20 28L12 20z'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Diaguita Square Greca Pattern from the physical Sangotay Bar */
+        .border-diaguita-greca {
+            background-color: #F9F4EB;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='24' viewBox='0 0 40 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 2h16v20H4V2zm4 4v12h8V6H8zm2 2h4v8h-4V8zm18-6h16v20H28V2zm4 4v12h8V6h-8zm2 2h4v8h-4V8z' fill='%23120F0D'/%3E%3C/svg%3E");
+            background-size: 40px 24px;
+            background-repeat: repeat-x;
+        }
+
+        .border-diaguita {
+            border-image: repeating-linear-gradient(45deg, #D48B28, #D48B28 10px, #A6533B 10px, #A6533B 20px) 1;
+        }
+
+        /* Glow Effects */
+        .glow-amber {
+            box-shadow: 0 0 40px -5px rgba(212, 139, 40, 0.3);
+        }
+
+        .glow-terracota {
+            box-shadow: 0 0 40px -5px rgba(166, 83, 59, 0.35);
+        }
+
+        .text-gradient-amber {
+            background: linear-gradient(135deg, #F9F4EB 0%, #D48B28 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-gradient-terracota {
+            background: linear-gradient(135deg, #F9F4EB 20%, #A6533B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Glassmorphism elements */
+        .glass-panel {
+            background: rgba(28, 24, 20, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(212, 139, 40, 0.2);
+        }
+
+        /* Pulse animation for CTA ring */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 0.4; }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+        .animate-pulse-ring {
+            animation: pulse-ring 2.5s infinite ease-in-out;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #120F0D;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3D3328;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A6533B;
+        }
+    </style>
+</head>
+<body class="bg-sangotay-bg text-sangotay-cream antialiased selection:bg-terracota selection:text-white bg-grain">
+
+    <!-- NAVIGATION BAR -->
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto flex items-center justify-between glass-panel rounded-full px-5 py-2.5 border border-sangotay-border/80 shadow-2xl">
+            <!-- Brand Logo / Name with Official Emblem Stylization -->
+            <a href="#hero" class="flex items-center gap-3 group">
+                <!-- Mini Logo Emblem SVG with Cacique Sangotay -->
+                <div class="relative w-11 h-11 rounded-full bg-gradient-to-br from-amber-gold via-terracota to-sangotay-card flex items-center justify-center p-0.5 shadow-md group-hover:scale-105 transition-transform">
+                    <div class="w-full h-full rounded-full bg-sangotay-bg flex items-center justify-center overflow-hidden border border-amber-gold/40 p-1">
+                        <svg viewBox="0 0 100 100" class="w-full h-full text-amber-gold filter drop-shadow">
+                            <!-- Snowy Mountain Background Contour -->
+                            <polygon points="10,60 30,35 50,55 70,25 90,60" fill="#1E3A5F" opacity="0.8"/>
+                            <polygon points="10,60 30,35 40,45" fill="#FFFFFF" opacity="0.9"/>
+                            <polygon points="50,55 70,25 78,38" fill="#FFFFFF" opacity="0.9"/>
+                            <!-- Cacique Sangotay Silhouette -->
+                            <circle cx="58" cy="36" r="8" fill="#F9F4EB" />
+                            <path d="M52 42 L25 38 L20 40" stroke="#F9F4EB" stroke-width="3.5" stroke-linecap="round" fill="none" />
+                            <polygon points="20,40 15,38 18,43" fill="#D48B28" />
+                            <path d="M48 44 L68 44 L64 75 L44 75 Z" fill="#F9F4EB" />
+                            <path d="M62 30 Q 70 18 66 12" stroke="#D48B28" stroke-width="2.5" fill="none" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-editorial text-lg tracking-wider font-bold text-sangotay-cream group-hover:text-amber-gold transition-colors leading-tight">SANGOTAY</span>
+                    <span class="text-[9px] tracking-widest text-amber-gold font-semibold uppercase -mt-0.5">Alto del Carmen • Huasco Alto</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center gap-7 text-xs font-semibold tracking-wider uppercase text-sangotay-cream/80">
+                <a href="#hero" class="hover:text-amber-gold transition-colors">Inicio</a>
+                <a href="#emblema" class="hover:text-amber-gold transition-colors">El Emblema</a>
+                <a href="#afiche" class="hover:text-amber-gold transition-colors">Imagen Oficial</a>
+                <a href="#cervezas" class="hover:text-amber-gold transition-colors">Variedades</a>
+                <a href="#galeria" class="hover:text-amber-gold transition-colors">Galería</a>
+                <a href="#eventos" class="hover:text-amber-gold transition-colors">Barra Móvil</a>
+                <a href="#elaboracion" class="hover:text-amber-gold transition-colors">Calidad</a>
+                <a href="#valle" class="hover:text-amber-gold transition-colors">El Valle</a>
+            </nav>
+
+            <!-- CTA Header WhatsApp Button & Instagram -->
+            <div class="hidden sm:flex items-center gap-3">
+                <a href="https://www.instagram.com/sangotay_cerveceria" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   aria-label="Instagram Cervecería Sangotay"
+                   class="w-9 h-9 rounded-full bg-sangotay-card border border-sangotay-border hover:border-amber-gold flex items-center justify-center text-sangotay-cream hover:text-amber-gold transition-colors">
+                    <i class="fa-brands fa-instagram text-base"></i>
+                </a>
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="bg-gradient-to-r from-amber-gold to-terracota hover:from-amber-glow hover:to-terracota-light text-sangotay-bg font-bold text-xs px-4 py-2.5 rounded-full transition-all transform hover:-translate-y-0.5 shadow-lg flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                    <span>Contactar</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden text-sangotay-cream text-xl p-2 hover:text-amber-gold transition-colors">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-3 glass-panel rounded-2xl p-6 border border-sangotay-border shadow-2xl">
+            <nav class="flex flex-col gap-3 text-center font-medium">
+                <a href="#hero" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Inicio</a>
+                <a href="#emblema" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">El Cacique y el Emblema</a>
+                <a href="#cervezas" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Nuestras Cervezas</a>
+                <a href="#galeria" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Galería Fotográfica</a>
+                <a href="#eventos" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Eventos y Barra Móvil</a>
+                <a href="#elaboracion" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">Elaboración y Calidad</a>
+                <a href="#valle" class="mobile-nav-link py-2 border-b border-sangotay-border/40 text-sangotay-cream">El Valle del Huasco</a>
+                <a href="https://www.instagram.com/sangotay_cerveceria" target="_blank" class="text-amber-gold flex items-center justify-center gap-2 py-2">
+                    <i class="fa-brands fa-instagram text-lg"></i>
+                    <span>@sangotay_cerveceria</span>
+                </a>
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+                   target="_blank" 
+                   class="bg-gradient-to-r from-amber-gold to-terracota text-sangotay-bg font-bold py-3 rounded-full mt-2 flex items-center justify-center gap-2 shadow-lg">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Consultar por WhatsApp</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden bg-diaguita-pattern">
+        <!-- Ambient Radial Glows -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-amber-gold/15 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-terracota/20 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            
+            <!-- CACIQUE SANGOTAY EMBLEM - FRONT & CENTER AT THE VERY TOP OF THE PAGE -->
+            <div class="flex flex-col items-center text-center mb-8 sm:mb-10">
+                <div class="relative group">
+                    <!-- Glowing Aura Ring -->
+                    <div class="absolute -inset-3 bg-gradient-to-r from-amber-gold via-terracota to-amber-glow rounded-[50%] blur-xl opacity-70 group-hover:opacity-100 transition duration-500 animate-pulse-ring"></div>
+                    
+                    <!-- Official Oval Emblem Badge -->
+                    <div class="relative w-52 h-64 sm:w-60 sm:h-72 rounded-[50%] border-4 border-amber-gold bg-gradient-to-b from-sky-900 via-amber-950 to-sangotay-bg shadow-2xl overflow-hidden flex flex-col justify-between items-center p-3 border-amber-gold/90">
+                        
+                        <!-- Diaguita Inner Border -->
+                        <div class="absolute inset-1.5 rounded-[50%] border-2 border-dashed border-amber-gold/50 pointer-events-none"></div>
+
+                        <!-- Sunset Mountain & Valley Background SVG -->
+                        <div class="absolute inset-x-0 top-0 h-36 opacity-60 pointer-events-none">
+                            <svg viewBox="0 0 400 200" class="w-full h-full">
+                                <defs>
+                                    <linearGradient id="sunset-hero" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#F2A93B" />
+                                        <stop offset="50%" stop-color="#A6533B" />
+                                        <stop offset="100%" stop-color="#1E3A5F" />
+                                    </linearGradient>
+                                </defs>
+                                <rect width="400" height="200" fill="url(#sunset-hero)" />
+                                <polygon points="0,180 80,70 160,130 260,30 360,140 400,180" fill="#2A1B12" opacity="0.8" />
+                                <polygon points="0,200 120,110 220,170 320,80 400,200" fill="#120F0D" />
+                            </svg>
+                        </div>
+
+                        <!-- Central Illustration: Cacique Sangotay with Spear pointing to Valley -->
+                        <div class="relative z-10 pt-2 text-center">
+                            <div class="relative mx-auto w-28 h-28 flex items-center justify-center">
+                                <svg viewBox="0 0 100 100" class="w-full h-full text-amber-gold filter drop-shadow-xl">
+                                    <!-- Snowy Mountain Background Contour -->
+                                    <polygon points="10,60 30,35 50,55 70,25 90,60" fill="#1E3A5F" opacity="0.6"/>
+                                    <polygon points="10,60 30,35 40,45" fill="#FFFFFF" opacity="0.8"/>
+                                    <polygon points="50,55 70,25 78,38" fill="#FFFFFF" opacity="0.8"/>
+                                    <!-- Cacique Sangotay Silhouette pointing to left valley -->
+                                    <circle cx="58" cy="36" r="8" fill="#F9F4EB" />
+                                    <!-- Pointing Arm -->
+                                    <path d="M52 42 L25 38 L20 40" stroke="#F9F4EB" stroke-width="3.5" stroke-linecap="round" fill="none" />
+                                    <polygon points="20,40 15,38 18,43" fill="#D48B28" />
+                                    <!-- Torso & Traditional Feather -->
+                                    <path d="M48 44 L68 44 L64 75 L44 75 Z" fill="#F9F4EB" />
+                                    <path d="M62 30 Q 70 18 66 12" stroke="#D48B28" stroke-width="2.5" fill="none" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Official Ribbon Banner -->
+                        <div class="relative z-10 w-full py-1.5 bg-sangotay-bg border-y-2 border-amber-gold shadow-2xl flex items-center justify-center gap-1.5">
+                            <span class="text-amber-gold text-xs">★</span>
+                            <div class="text-center">
+                                <span class="text-[8px] uppercase tracking-widest text-amber-gold block font-semibold leading-none">CERVECERÍA</span>
+                                <span class="font-editorial text-base font-bold text-sangotay-cream tracking-wide">Sangotay</span>
+                            </div>
+                            <span class="text-amber-gold text-xs">★</span>
+                        </div>
+
+                        <!-- Subtitle text -->
+                        <div class="relative z-10 pb-1.5 text-center">
+                            <p class="text-[9px] font-bold tracking-widest text-amber-gold uppercase">ALTO DEL CARMEN</p>
+                            <p class="text-[8px] font-medium tracking-wider text-sangotay-cream/80 uppercase">HUASCO ALTO</p>
+                        </div>
+
+                        <!-- Side Wheat Sheaves -->
+                        <div class="absolute bottom-3 left-2 text-amber-gold text-sm opacity-90">🌾</div>
+                        <div class="absolute bottom-3 right-2 text-amber-gold text-sm opacity-90">🌾</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Narrative Headline & Official Slogan -->
+                <div class="lg:col-span-7 text-left space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-sangotay-card/90 border border-amber-gold/40 text-amber-gold text-xs font-bold tracking-widest uppercase shadow-lg backdrop-blur-md">
+                        <span class="w-2.5 h-2.5 rounded-full bg-amber-gold animate-pulse"></span>
+                        <span>Artesanal • Del Corazón del Valle</span>
+                    </div>
+                    
+                    <h1 class="font-editorial text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-sangotay-cream leading-[1.08]">
+                        Sabor que nace en <br>
+                        <span class="text-gradient-amber italic font-serif">nuestro Valle</span>
+                    </h1>
+
+                    <p class="text-sangotay-muted text-base sm:text-xl font-light leading-relaxed max-w-2xl">
+                        Nacida bajo los cielos limpios y las montañas sagradas de Alto del Carmen. Una cerveza de elaboración cuidadosa, inspirada en la fuerza del Cacique Sangotay.
+                    </p>
+
+                    <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="bg-gradient-to-r from-amber-gold via-terracota to-terracota-dark text-sangotay-bg hover:text-white font-bold text-base px-8 py-4 rounded-full shadow-2xl hover:shadow-amber-gold/30 transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-3 border border-amber-gold/50">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Pedir por WhatsApp</span>
+                        </a>
+
+                        <a href="#emblema" 
+                           class="glass-panel text-sangotay-cream hover:text-amber-gold font-semibold text-sm px-6 py-4 rounded-full transition-all flex items-center justify-center gap-2 hover:border-amber-gold/50">
+                            <span>El Cacique y el Emblema</span>
+                            <i class="fa-solid fa-arrow-down text-xs"></i>
+                        </a>
+                    </div>
+
+                    <!-- Quick Location & Identity Pills -->
+                    <div class="pt-6 border-t border-sangotay-border/60 grid grid-cols-3 gap-3 max-w-lg text-center">
+                        <div class="p-3 rounded-2xl bg-sangotay-card/60 border border-sangotay-border/60">
+                            <span class="block text-amber-gold font-bold text-sm">Origen</span>
+                            <span class="text-[11px] text-sangotay-muted">Alto del Carmen</span>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-sangotay-card/60 border border-sangotay-border/60">
+                            <span class="block text-amber-gold font-bold text-sm">Identidad</span>
+                            <span class="text-[11px] text-sangotay-muted">Huasco Alto</span>
+                        </div>
+                        <div class="p-3 rounded-2xl bg-sangotay-card/60 border border-sangotay-border/60">
+                            <span class="block text-amber-gold font-bold text-sm">Calidad</span>
+                            <span class="text-[11px] text-sangotay-muted">Agua de Deshielo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Slogan Card Showcase -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md group">
+                        
+                        <!-- Glowing Backlight -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-amber-gold/30 to-terracota/30 rounded-3xl blur-2xl transform group-hover:scale-105 transition-transform duration-500"></div>
+
+                        <!-- Card Frame -->
+                        <div class="relative glass-panel p-6 sm:p-8 rounded-3xl border border-amber-gold/40 shadow-2xl text-center space-y-6 overflow-hidden">
+                            
+                            <!-- Top Decorative Border -->
+                            <div class="h-1.5 w-full bg-gradient-to-r from-amber-gold via-terracota to-amber-gold rounded-full opacity-90 mb-2"></div>
+
+                            <!-- Slogan Display Box -->
+                            <div class="space-y-3 pt-2">
+                                <span class="text-xs tracking-widest text-amber-gold uppercase font-bold block">Slogan Oficial</span>
+                                <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-sangotay-cream leading-tight">
+                                    “Sabor que nace en nuestro Valle”
+                                </h3>
+                                <p class="text-xs sm:text-sm text-sangotay-muted leading-relaxed">
+                                    Cerveza artesanal elaborada en Alto del Carmen con agua pura de precordillera y la fuerza ancestral del Cacique Sangotay.
+                                </p>
+                            </div>
+
+                            <!-- Sub-details -->
+                            <div class="p-4 rounded-2xl bg-sangotay-bg/80 border border-sangotay-border space-y-2">
+                                <div class="flex items-center justify-between text-xs text-sangotay-cream font-semibold">
+                                    <span><i class="fa-solid fa-beer-mug-empty text-amber-gold mr-1.5"></i> Golden Ale (4,5°)</span>
+                                    <span class="text-amber-gold">Botella 330 CC / Barril</span>
+                                </div>
+                                <div class="flex items-center justify-between text-xs text-sangotay-cream font-semibold border-t border-sangotay-border/50 pt-2">
+                                    <span><i class="fa-solid fa-beer-mug-empty text-terracota-light mr-1.5"></i> Scottish Ale (4,5°)</span>
+                                    <span class="text-terracota-light">Botella 330 CC / Barril</span>
+                                </div>
+                            </div>
+
+                            <a href="https://wa.me/56937194829?text=Hola,%20quiero%20pedir%20Cerveza%20Sangotay." 
+                               target="_blank"
+                               class="w-full bg-amber-gold hover:bg-amber-glow text-sangotay-bg font-bold text-xs py-3 rounded-full transition-all flex items-center justify-center gap-2 shadow-md">
+                                <i class="fa-brands fa-whatsapp text-base"></i>
+                                <span>Pedir por WhatsApp (+56 9 3719 4829)</span>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION — AFICHE OFICIAL Y CAMPAÑA -->
+    <section id="afiche" class="py-20 relative bg-sangotay-card/80 border-y border-sangotay-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Graphic Card Presentation -->
+                <div class="lg:col-span-6 flex justify-center">
+                    <div class="relative w-full max-w-lg rounded-3xl overflow-hidden border-2 border-amber-gold/50 shadow-2xl bg-sangotay-bg p-4 group">
+                        
+                        <!-- Inner Poster Canvas Banner -->
+                        <div class="relative rounded-2xl overflow-hidden border border-sangotay-border bg-gradient-to-b from-sangotay-card via-amber-950/40 to-sangotay-bg p-8 text-center space-y-8">
+                            
+                            <!-- Top Right Tagline -->
+                            <div class="absolute top-4 right-4 bg-amber-gold/20 border border-amber-gold/40 px-3 py-1 rounded-full text-[10px] font-bold text-amber-gold uppercase tracking-widest">
+                                Artesanal del Corazón del Valle
+                            </div>
+
+                            <!-- Logo Emblem Center -->
+                            <div class="pt-4 flex flex-col items-center">
+                                <div class="w-20 h-20 rounded-full border-2 border-amber-gold bg-sangotay-bg flex items-center justify-center text-3xl shadow-xl">
+                                    🏹
+                                </div>
+                                <span class="font-editorial text-xl font-bold text-sangotay-cream mt-2 tracking-wider">CERVECERÍA SANGOTAY</span>
+                                <span class="text-[10px] text-amber-gold font-bold tracking-widest uppercase">Alto del Carmen • Huasco Alto</span>
+                            </div>
+
+                            <!-- Big Slogan Graphic -->
+                            <div class="py-4 space-y-1">
+                                <p class="text-2xl sm:text-4xl font-extrabold uppercase tracking-tight text-white font-sans leading-none">
+                                    SABOR
+                                </p>
+                                <p class="text-lg sm:text-2xl font-bold uppercase tracking-wider text-sangotay-cream leading-none">
+                                    QUE NACE EN NUESTRO
+                                </p>
+                                <p class="text-4xl sm:text-6xl font-editorial italic text-gradient-amber font-serif font-bold leading-none pt-1">
+                                    Valle
+                                </p>
+                            </div>
+
+                            <!-- Glass and Bottle Mockup Representation -->
+                            <div class="flex items-center justify-center gap-6 pt-2">
+                                <div class="flex flex-col items-center">
+                                    <div class="w-12 h-28 rounded-t-lg bg-gradient-to-b from-amber- gold/80 via-amber-600 to-amber-900 border-2 border-amber-gold/60 flex items-center justify-center text-xs text-sangotay-bg font-bold shadow-lg">
+                                        330 CC
+                                    </div>
+                                    <span class="text-[10px] text-sangotay-muted mt-2 font-semibold">Botella Ámbar</span>
+                                </div>
+
+                                <div class="flex flex-col items-center">
+                                    <div class="w-14 h-32 rounded-t-xl bg-gradient-to-b from-white via-amber-400 to-amber-600 border-2 border-amber-gold/60 flex flex-col justify-between items-center py-2 shadow-xl">
+                                        <span class="text-[9px] text-sangotay-bg font-extrabold">ESPUMA</span>
+                                        <span class="text-xs">🍺</span>
+                                    </div>
+                                    <span class="text-[10px] text-sangotay-muted mt-2 font-semibold">Vaso Schop Oficial</span>
+                                </div>
+                            </div>
+
+                            <p class="text-xs text-amber-gold font-semibold uppercase tracking-widest pt-2">
+                                ★ Alto del Carmen • Región de Atacama ★
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Text Description of the Official Branding -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-amber-gold text-xs font-bold uppercase tracking-widest">
+                        <i class="fa-solid fa-certificate"></i>
+                        <span>Imagen Oficial de Campaña</span>
+                    </div>
+
+                    <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-sangotay-cream leading-tight">
+                        La Esencia del Valle <br>
+                        <span class="text-gradient-amber">en cada Detalle</span>
+                    </h2>
+
+                    <p class="text-sangotay-muted text-base leading-relaxed font-light">
+                        Nuestra gráfica publicitaria oficial rinde tributo a la majestuosidad de la cordillera, a las parras del Huasco Alto y al Cacique Sangotay que señala con orgullo la riqueza de esta tierra.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-sangotay-bg/60 border border-sangotay-border">
+                            <div class="w-10 h-10 rounded-xl bg-amber-gold/20 text-amber-gold flex items-center justify-center text-lg flex-shrink-0">
+                                🌄
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-sangotay-cream text-base">Atardecer en Huasco Alto</h4>
+                                <p class="text-xs text-sangotay-muted leading-relaxed">Los tonos dorados y terracota evocan la luz cálida del atardecer sobre los cerros de Alto del Carmen.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-sangotay-bg/60 border border-sangotay-border">
+                            <div class="w-10 h-10 rounded-xl bg-terracota/20 text-terracota-light flex items-center justify-center text-lg flex-shrink-0">
+                                🍺
+                            </div>
+                            <div>
+                                <h4 class="font-serif font-bold text-sangotay-cream text-base">Formato y Servido Perfecto</h4>
+                                <p class="text-xs text-sangotay-muted leading-relaxed">Presentación en botella de 330 CC con tapa dorada y copa o vaso chopped institucional.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a href="https://wa.me/56937194829?text=Hola,%20vi%20la%20imagen%20oficial%20de%20Cervecer%C3%ADa%20Sangotay%20y%20quiero%20hacer%20un%20pedido." 
+                           target="_blank" 
+                           class="bg-amber-gold hover:bg-amber-glow text-sangotay-bg font-bold text-sm px-7 py-3.5 rounded-full transition-all shadow-lg inline-flex items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Pedir Cerveza Sangotay por WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION — EL EMBLEMA Y LA IDENTIDAD -->
+    <section id="emblema" class="py-24 relative bg-sangotay-card/60 border-y border-sangotay-border/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-amber-gold uppercase tracking-widest text-xs font-bold block">Simbología & Raíces</span>
+                <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-sangotay-cream">
+                    El Emblema del <span class="text-gradient-amber">Cacique Sangotay</span>
+                </h2>
+                <p class="text-sangotay-muted text-base font-light leading-relaxed">
+                    Cada detalle de nuestra imagen corporativa rescata la historia, la cultura y la geografía singular de Alto del Carmen en el Valle del Huasco.
+                </p>
+            </div>
+
+            <!-- Emblem Story Breakdown Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Component 1: El Cacique -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border hover:border-amber-gold/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-amber-gold/15 text-amber-gold flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform border border-amber-gold/30">
+                            🏹
+                        </div>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">El Cacique Sangotay</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Representa el liderazgo ancestral, la bravura y la protección de este territorio fértil. Señala con determinación el camino hacia el futuro y el esplendor del valle.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-amber-gold font-semibold uppercase tracking-wider">
+                        Visión y Liderazgo
+                    </div>
+                </div>
+
+                <!-- Component 2: La Cordillera y el Valle -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border hover:border-amber-gold/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-andes-sky/20 text-andes-sky flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform border border-andes-sky/40">
+                            🏔️
+                        </div>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Andes & Huasco Alto</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Las cumbres nevadas de la cordillera proveen las aguas puras de deshielo que alimentan los parronales de Alto del Carmen y enriquecen la receta de nuestras cervezas.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-andes-sky font-semibold uppercase tracking-wider">
+                        Agua Pura de Deshielo
+                    </div>
+                </div>
+
+                <!-- Component 3: Iconografía Diaguita -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border hover:border-terracota/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-terracota/20 text-terracota-light flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform border border-terracota/30">
+                            ◆
+                        </div>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Guardas Diaguitas</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            El marco oval decorado con patrones geométricos rinde tributo a la alfarería y al legado artesanal Diaguita que habitó originalmente este valle de Atacama.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-terracota-light font-semibold uppercase tracking-wider">
+                        Patrimonio Cultural
+                    </div>
+                </div>
+
+                <!-- Component 4: Espigas de Oro -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border hover:border-amber-gold/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-amber-gold/15 text-amber-gold flex items-center justify-center text-2xl mb-5 group-hover:scale-110 transition-transform border border-amber-gold/30">
+                            🌾
+                        </div>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Las Espigas de Cereal</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Símbolo de la cosecha y la calidad cervecera. Representa el riguroso proceso de selección de maltas y lúpulos para lograr un perfil noble y equilibrado.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-amber-gold font-semibold uppercase tracking-wider">
+                        Nobleza Cervececa
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION — NUESTRAS CERVEZAS -->
+    <section id="cervezas" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-amber-gold uppercase tracking-widest text-xs font-bold block">Nuestras Variedades</span>
+                <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-sangotay-cream">
+                    Elaboradas con <span class="text-gradient-amber">pasión y dedicación</span>
+                </h2>
+                <p class="text-sangotay-muted text-base font-light">
+                    Dos propuestas con personalidad propia, creadas en Alto del Carmen (Huasco Alto) para entregar una experiencia auténtica y memorable.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Product Card 1: GOLDEN ALE -->
+                <div class="glass-panel rounded-3xl overflow-hidden border border-sangotay-border hover:border-amber-gold/50 transition-all duration-300 flex flex-col group shadow-xl">
+                    <div class="relative aspect-[4/3] w-full overflow-hidden bg-sangotay-card">
+                        <img src="https://images.unsplash.com/photo-1608270586620-248524c67de9?q=80&w=800&auto=format&fit=crop" 
+                             alt="Cerveza Sangotay Golden Ale Alto del Carmen" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
+                        <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg/90 via-transparent to-transparent"></div>
+                        <div class="absolute top-4 right-4 bg-sangotay-bg/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-amber-gold border border-amber-gold/30 shadow-md">
+                            Golden Ale • 4,5° GL
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs text-amber-gold font-semibold uppercase tracking-wider">Dorada & Refrescante</span>
+                        <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mt-1 mb-2">Golden Ale</h3>
+                        <p class="text-sangotay-muted text-sm mb-4 leading-relaxed">
+                            Del Valle del Huasco: ligera, refrescante y dorada con delicadas notas florales y cítricas, fruto de una elaboración cuidadosa con agua de cordillera.
+                        </p>
+
+                        <div class="mb-6 p-3.5 rounded-xl bg-sangotay-bg/80 border border-sangotay-border/60 text-xs text-sangotay-cream/90 space-y-1.5">
+                            <p><strong class="text-amber-gold">Graduación & Formato:</strong> 4,5° GL | Botella 330 CC y Barril</p>
+                            <p><strong class="text-amber-gold">Origen:</strong> Alto del Carmen (Huasco Alto)</p>
+                            <p><strong class="text-amber-gold">Perfil:</strong> Floral, refrescante, final limpio</p>
+                        </div>
+
+                        <div class="mt-auto pt-4 border-t border-sangotay-border/40 flex items-center justify-between">
+                            <span class="text-xs text-sangotay-muted italic">330 CC / Barril</span>
+                            <a href="https://wa.me/56937194829?text=Hola,%20quiero%20consultar%20por%20Sangotay%20Golden%20Ale%20330cc." 
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="bg-amber-gold hover:bg-amber-glow text-sangotay-bg font-bold text-xs px-4 py-2.5 rounded-full transition-all shadow-md flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Consultar</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2: SCOTTISH ALE -->
+                <div class="glass-panel rounded-3xl overflow-hidden border border-sangotay-border hover:border-terracota/50 transition-all duration-300 flex flex-col group shadow-xl">
+                    <div class="relative aspect-[4/3] w-full overflow-hidden bg-sangotay-card">
+                        <img src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=800&auto=format&fit=crop" 
+                             alt="Cerveza Sangotay Scottish Ale Valle del Huasco" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
+                        <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg/90 via-transparent to-transparent"></div>
+                        <div class="absolute top-4 right-4 bg-sangotay-bg/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-terracota-light border border-terracota/30 shadow-md">
+                            Scottish Ale • 4,5° GL
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs text-terracota-light font-semibold uppercase tracking-wider">Carácter & Maltas Tostadas</span>
+                        <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mt-1 mb-2">Scottish Ale</h3>
+                        <p class="text-sangotay-muted text-sm mb-4 leading-relaxed">
+                            Cuyos aromas tostados, caramelo y sutil toque ahumado evocan la esencia de los frutos secos y parronales del Valle del Huasco.
+                        </p>
+
+                        <div class="mb-6 p-3.5 rounded-xl bg-sangotay-bg/80 border border-sangotay-border/60 text-xs text-sangotay-cream/90 space-y-1.5">
+                            <p><strong class="text-terracota-light">Graduación & Formato:</strong> 4,5° GL | Botella 330 CC y Barril</p>
+                            <p><strong class="text-terracota-light">Origen:</strong> Alto del Carmen (Huasco Alto)</p>
+                            <p><strong class="text-terracota-light">Perfil:</strong> Caramelo, malta tostada y cuerpo equilibrado</p>
+                        </div>
+
+                        <div class="mt-auto pt-4 border-t border-sangotay-border/40 flex items-center justify-between">
+                            <span class="text-xs text-sangotay-muted italic">330 CC / Barril</span>
+                            <a href="https://wa.me/56937194829?text=Hola,%20quiero%20consultar%20por%20Sangotay%20Scottish%20Ale%20330cc%204.5%C2%B0GL." 
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="bg-terracota hover:bg-terracota-light text-white font-bold text-xs px-4 py-2.5 rounded-full transition-all shadow-md flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Consultar</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3: BARRILES & SCHOP ARTESANAL -->
+                <div class="glass-panel rounded-3xl overflow-hidden border border-sangotay-border hover:border-amber-gold/50 transition-all duration-300 flex flex-col group shadow-xl">
+                    <div class="relative aspect-[4/3] w-full overflow-hidden bg-sangotay-card">
+                        <img src="https://images.unsplash.com/photo-1571613316887-6f8d5cbf7ef7?q=80&w=800&auto=format&fit=crop" 
+                             alt="Servicio de Schop y Barriles Sangotay" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
+                        <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg/90 via-transparent to-transparent"></div>
+                        <div class="absolute top-4 right-4 bg-sangotay-bg/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-amber-gold border border-amber-gold/30 shadow-md">
+                            Barriles 30L / 50L
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <span class="text-xs text-amber-gold font-semibold uppercase tracking-wider">Cerveza Tirada Directa</span>
+                        <h3 class="font-editorial text-2xl font-bold text-sangotay-cream mt-1 mb-2">Barriles & Schop</h3>
+                        <p class="text-sangotay-muted text-sm mb-4 leading-relaxed">
+                            Formato de barra profesional para bares, restaurantes y eventos en el Valle del Huasco. Disfruta Golden Ale y Scottish Ale heladas tiradas desde la chopera.
+                        </p>
+
+                        <div class="mb-6 p-3.5 rounded-xl bg-sangotay-bg/80 border border-sangotay-border/60 text-xs text-sangotay-cream/90 space-y-1.5">
+                            <p><strong class="text-amber-gold">Formatos Disponibles:</strong> Barriles Keg 30L y 50L</p>
+                            <p><strong class="text-amber-gold">Servicio:</strong> Incluye equipo dispensador y gas</p>
+                            <p><strong class="text-amber-gold">Variedades:</strong> Golden Ale (4,5°) / Scottish Ale (4,5°)</p>
+                        </div>
+
+                        <div class="mt-auto pt-4 border-t border-sangotay-border/40 flex items-center justify-between">
+                            <span class="text-xs text-sangotay-muted italic">Eventos & Locales</span>
+                            <a href="https://wa.me/56937194829?text=Hola,%20quiero%20consultar%20por%20barriles%20de%20Schop%20Sangotay%20para%20un%20evento." 
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="bg-amber-gold hover:bg-amber-glow text-sangotay-bg font-bold text-xs px-4 py-2.5 rounded-full transition-all shadow-md flex items-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                                <span>Cotizar Barril</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION — GALERÍA FOTOGRÁFICA Y VISUAL (#galeria) -->
+    <section id="galeria" class="py-20 relative bg-sangotay-card/40 border-y border-sangotay-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="text-amber-gold uppercase tracking-widest text-xs font-bold block">Experiencia Sangotay</span>
+                <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-sangotay-cream">
+                    Galería del <span class="text-gradient-amber">Valle y la Cervecería</span>
+                </h2>
+                <p class="text-sangotay-muted text-base font-light">
+                    Explora el ambiente de nuestra barra, los paisajes de Alto del Carmen y el servido perfecto de nuestras cervezas artesanales.
+                </p>
+
+                <!-- Filter Category Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-2 pt-4">
+                    <button class="gallery-tab active px-5 py-2 rounded-full text-xs font-bold bg-amber-gold text-sangotay-bg shadow-lg transition-all" data-filter="all">Todas</button>
+                    <button class="gallery-tab px-5 py-2 rounded-full text-xs font-bold glass-panel text-sangotay-cream hover:text-amber-gold transition-all" data-filter="cervezas">Cervezas</button>
+                    <button class="gallery-tab px-5 py-2 rounded-full text-xs font-bold glass-panel text-sangotay-cream hover:text-amber-gold transition-all" data-filter="barra">Barra Móvil</button>
+                    <button class="gallery-tab px-5 py-2 rounded-full text-xs font-bold glass-panel text-sangotay-cream hover:text-amber-gold transition-all" data-filter="valle">El Valle</button>
+                </div>
+            </div>
+
+            <!-- Image Grid Layout -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+                
+                <!-- Gallery Item 1: Tirado de Schop -->
+                <div class="gallery-item cervezas relative rounded-3xl overflow-hidden glass-panel border border-sangotay-border group cursor-pointer aspect-[4/3]" data-category="cervezas" onclick="openLightbox('https://images.unsplash.com/photo-1584225065152-4a1454aa3d4e?q=80&w=1200&auto=format&fit=crop', 'Tirado de Schop Sangotay', 'Servido fresco desde la chopera en vaso helado.')">
+                    <img src="https://images.unsplash.com/photo-1584225065152-4a1454aa3d4e?q=80&w=800&auto=format&fit=crop" 
+                         alt="Tirado de Schop artesanal Sangotay" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[10px] uppercase font-bold text-amber-gold tracking-widest">Cerveza Artesanal</span>
+                        <h4 class="font-editorial text-lg font-bold text-sangotay-cream">Servido Helado Perfecto</h4>
+                        <p class="text-xs text-sangotay-muted">Espuma cremosa y aroma a maltas de precordillera.</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sangotay-bg/80 backdrop-blur-md flex items-center justify-center text-amber-gold opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2: Barra Móvil en Eventos -->
+                <div class="gallery-item barra relative rounded-3xl overflow-hidden glass-panel border border-sangotay-border group cursor-pointer aspect-[4/3]" data-category="barra" onclick="openLightbox('https://images.unsplash.com/photo-1575444758702-4a6b9222336e?q=80&w=1200&auto=format&fit=crop', 'Barra Móvil en Eventos', 'Nuestra barra de madera artesanal equipada con torres Cobra cromadas.')">
+                    <img src="https://images.unsplash.com/photo-1575444758702-4a6b9222336e?q=80&w=800&auto=format&fit=crop" 
+                         alt="Barra Móvil Sangotay para eventos" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[10px] uppercase font-bold text-amber-gold tracking-widest">Barra Móvil</span>
+                        <h4 class="font-editorial text-lg font-bold text-sangotay-cream">Torres Cobra 4 Taps</h4>
+                        <p class="text-xs text-sangotay-muted">Atención directa para matrimonios, ferias y celebraciones.</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sangotay-bg/80 backdrop-blur-md flex items-center justify-center text-amber-gold opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3: Atardecer en Alto del Carmen -->
+                <div class="gallery-item valle relative rounded-3xl overflow-hidden glass-panel border border-sangotay-border group cursor-pointer aspect-[4/3]" data-category="valle" onclick="openLightbox('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1200&auto=format&fit=crop', 'Atardecer en Huasco Alto', 'Los tonos dorados que inspiran el color de Sangotay Golden Ale.')">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=800&auto=format&fit=crop" 
+                         alt="Montañas y valles de Alto del Carmen" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[10px] uppercase font-bold text-terracota-light tracking-widest">El Valle del Huasco</span>
+                        <h4 class="font-editorial text-lg font-bold text-sangotay-cream">Montañas de Precordillera</h4>
+                        <p class="text-xs text-sangotay-muted">Agua pura de deshielo y cielos más limpios del mundo.</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sangotay-bg/80 backdrop-blur-md flex items-center justify-center text-amber-gold opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4: Botella y Vaso Schop -->
+                <div class="gallery-item cervezas relative rounded-3xl overflow-hidden glass-panel border border-sangotay-border group cursor-pointer aspect-[4/3]" data-category="cervezas" onclick="openLightbox('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=1200&auto=format&fit=crop', 'Presentación en Botella 330 CC', 'Formato ideal para refrescar tardes soleadas en el quincho o la piscina.')">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?q=80&w=800&auto=format&fit=crop" 
+                         alt="Botella Sangotay artesanal" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[10px] uppercase font-bold text-amber-gold tracking-widest">Botellas 330 CC</span>
+                        <h4 class="font-editorial text-lg font-bold text-sangotay-cream">Cerveza de Autor</h4>
+                        <p class="text-xs text-sangotay-muted">Golden Ale (4,5°) y Scottish Ale (4,5°).</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sangotay-bg/80 backdrop-blur-md flex items-center justify-center text-amber-gold opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5: Brindis al aire libre -->
+                <div class="gallery-item barra relative rounded-3xl overflow-hidden glass-panel border border-sangotay-border group cursor-pointer aspect-[4/3]" data-category="barra" onclick="openLightbox('https://images.unsplash.com/photo-1518176258614-45849302888b?q=80&w=1200&auto=format&fit=crop', 'Momentos de Brindis', 'Acompañando asados, eventos y reuniones en Alto del Carmen.')">
+                    <img src="https://images.unsplash.com/photo-1518176258614-45849302888b?q=80&w=800&auto=format&fit=crop" 
+                         alt="Brindis con cerveza Sangotay" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[10px] uppercase font-bold text-amber-gold tracking-widest">Eventos Especiales</span>
+                        <h4 class="font-editorial text-lg font-bold text-sangotay-cream">Sabor para Compartir</h4>
+                        <p class="text-xs text-sangotay-muted">El maridaje perfecto para la gastronomía regional.</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sangotay-bg/80 backdrop-blur-md flex items-center justify-center text-amber-gold opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6: Río y Valle fértil -->
+                <div class="gallery-item valle relative rounded-3xl overflow-hidden glass-panel border border-sangotay-border group cursor-pointer aspect-[4/3]" data-category="valle" onclick="openLightbox('https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=1200&auto=format&fit=crop', 'Ríos y Parronales de Huasco Alto', 'Naturaleza viva de Atacama que nutre nuestro proceso artesanal.')">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop" 
+                         alt="Paisaje fluvial del Valle del Huasco" 
+                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent opacity-0 group-hover:opacity-90 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <span class="text-[10px] uppercase font-bold text-terracota-light tracking-widest">Territorio Sagrado</span>
+                        <h4 class="font-editorial text-lg font-bold text-sangotay-cream">Aguas de Cordillera</h4>
+                        <p class="text-xs text-sangotay-muted">Fuerza e identidad del Cacique Sangotay.</p>
+                    </div>
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sangotay-bg/80 backdrop-blur-md flex items-center justify-center text-amber-gold opacity-0 group-hover:opacity-100 transition-opacity">
+                        <i class="fa-solid fa-expand text-xs"></i>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-sangotay-bg/95 backdrop-blur-xl flex items-center justify-center p-4">
+        <button onclick="closeLightbox()" aria-label="Cerrar vista previa" class="absolute top-6 right-6 w-12 h-12 rounded-full bg-sangotay-card border border-sangotay-border text-sangotay-cream hover:text-amber-gold text-xl flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="max-w-4xl w-full text-center space-y-4 p-2">
+            <div class="relative rounded-3xl overflow-hidden border border-amber-gold/40 shadow-2xl max-h-[75vh] mx-auto flex items-center justify-center bg-black">
+                <img id="lightbox-img" src="" alt="Vista previa imagen Sangotay" class="max-h-[75vh] w-auto object-contain">
+            </div>
+            <div>
+                <h3 id="lightbox-title" class="font-editorial text-2xl font-bold text-sangotay-cream"></h3>
+                <p id="lightbox-desc" class="text-xs text-sangotay-muted mt-1 max-w-lg mx-auto"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION — BARRA MÓVIL Y EVENTOS (#eventos) -->
+    <section id="eventos" class="py-24 relative bg-sangotay-card/80 border-t border-sangotay-border/60 overflow-hidden">
+        <!-- Ambient Light -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Details -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-gold/15 border border-amber-gold/40 text-amber-gold text-xs font-bold uppercase tracking-widest">
+                        <i class="fa-solid fa-beer-mug-empty"></i>
+                        <span>Servicio de Barra Móvil & Catering</span>
+                    </div>
+
+                    <h2 class="font-editorial text-3xl sm:text-5xl font-bold text-sangotay-cream leading-tight">
+                        Llevamos el Schop helado de <br>
+                        <span class="text-gradient-amber">Sangotay a tu evento</span>
+                    </h2>
+
+                    <p class="text-sangotay-muted text-base sm:text-lg leading-relaxed font-light">
+                        Contamos con nuestra **Barra de Madera artesanal con Grecas Diaguitas** y sistema de **Doble Torre Cobra (4 Taps / Canillas simultáneas)**. Servimos Golden Ale y Scottish Ale heladas tiradas directamente del barril para matrimonios, fiestas y eventos en Alto del Carmen y todo el Valle del Huasco.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="glass-panel p-4 rounded-2xl border border-sangotay-border space-y-1">
+                            <div class="flex items-center gap-2 text-amber-gold font-bold text-sm">
+                                <i class="fa-solid fa-beer-mug-empty"></i>
+                                <span>2 Torres Cobra (4 Taps)</span>
+                            </div>
+                            <p class="text-xs text-sangotay-muted">Servicio continuo de Schop en 4 canillas cromadas con medallones oficiales de Sangotay.</p>
+                        </div>
+
+                        <div class="glass-panel p-4 rounded-2xl border border-sangotay-border space-y-1">
+                            <div class="flex items-center gap-2 text-terracota-light font-bold text-sm">
+                                <i class="fa-solid fa-border-all"></i>
+                                <span>Barra con Grecas Diaguitas</span>
+                            </div>
+                            <p class="text-xs text-sangotay-muted">Barra de madera nativa con moldura beige de patrones Diaguitas y emblema oficial del Cacique.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-amber-gold/10 border border-amber-gold/30 text-xs text-sangotay-cream space-y-1">
+                        <span class="font-bold text-amber-gold uppercase tracking-wider block">★ Elaboración en Pequeños Lotes (180 Litros)</span>
+                        <p class="text-sangotay-muted">Garantía de máxima frescura en macerado y cocción directa desde Alto del Carmen.</p>
+                    </div>
+
+                    <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="https://wa.me/56937194829?text=Hola,%20quisiera%20reservar%20la%20Barra%20M%C3%B3vil%20de%20Sangotay%20para%20un%20evento." 
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="bg-gradient-to-r from-amber-gold to-terracota hover:from-amber-glow hover:to-terracota-light text-sangotay-bg font-bold px-7 py-3.5 rounded-full shadow-lg flex items-center justify-center gap-2.5 text-sm transition-all">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Reservar Barra Móvil para Eventos</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Visual Box representing draft tap setup -->
+                <div class="lg:col-span-5">
+                    <div class="glass-panel p-6 sm:p-8 rounded-3xl border border-amber-gold/40 shadow-2xl relative space-y-6 text-center">
+                        <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border border-sangotay-border">
+                            <img src="https://images.unsplash.com/photo-1575444758702-4a6b9222336e?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Barra Móvil Sangotay Schopería Taps" 
+                                 class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-transparent to-transparent"></div>
+                            <div class="absolute bottom-3 left-3 right-3 text-left">
+                                <span class="bg-amber-gold text-sangotay-bg text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full">Alto del Carmen</span>
+                                <p class="text-white font-editorial font-bold text-base mt-1">Golden Ale & Scottish Ale 330 CC & Schop</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3 text-left">
+                            <h4 class="font-editorial text-lg font-bold text-sangotay-cream">Equipamiento de la Barra Móvil</h4>
+                            
+                            <!-- Physical Bar Band Accent -->
+                            <div class="w-full h-5 rounded-md border-diaguita-greca border border-amber-gold/40 shadow-inner my-2" title="Grecas Diaguitas de la Barra Oficial Sangotay"></div>
+
+                            <ul class="text-xs text-sangotay-muted space-y-2">
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-check text-amber-gold"></i>
+                                    <span><strong>Barra de madera rústica</strong> con cenefa de Grecas Diaguitas tradicionales.</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-check text-amber-gold"></i>
+                                    <span><strong>Doble torre Cobra cromada</strong> (4 salidas de tirado helado simultáneo).</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-check text-amber-gold"></i>
+                                    <span><strong>Barriles Keg de 30L y 50L</strong> (Golden Ale & Scottish Ale de 180L por lote).</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-check text-amber-gold"></i>
+                                    <span>Atención directa en Alto del Carmen, El Tránsito, San Félix y Vallenar.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-3 border-t border-sangotay-border/60 flex items-center justify-between text-xs font-semibold text-amber-gold">
+                            <span><i class="fa-solid fa-calendar-check mr-1"></i> Agendar fecha por WhatsApp</span>
+                            <span>+56 9 3719 4829</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION — EXPERIENCIA EN EL VALLE -->
+    <section class="py-20 relative bg-sangotay-card/30 border-y border-sangotay-border/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="text-amber-gold uppercase tracking-widest text-xs font-bold block">En el Corazón de Huasco Alto</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-sangotay-cream">
+                    Disfruta Sangotay al aire libre en <span class="text-gradient-amber">Alto del Carmen</span>
+                </h2>
+                <p class="text-sangotay-muted text-sm font-light">
+                    Sol, piscinas, valles y quinchos. Cerveza artesanal de 330 CC (4,5° GL) lista para acompañar tus mejores momentos en el Valle del Huasco.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <div class="glass-panel p-5 rounded-3xl border border-sangotay-border text-center space-y-3">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-amber-gold/20 text-amber-gold flex items-center justify-center text-xl font-bold">
+                        🍺
+                    </div>
+                    <h3 class="font-serif font-bold text-lg text-sangotay-cream">Formato 330 CC</h3>
+                    <p class="text-xs text-sangotay-muted leading-relaxed">
+                        Botella de vidrio ámbar con tapa dorada. La dosis perfecta de frescura para refrescar las tardes soleadas del valle.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-5 rounded-3xl border border-sangotay-border text-center space-y-3">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-terracota/20 text-terracota-light flex items-center justify-center text-xl font-bold">
+                        ⛰️
+                    </div>
+                    <h3 class="font-serif font-bold text-lg text-sangotay-cream">Equilibrio 4,5° GL</h3>
+                    <p class="text-xs text-sangotay-muted leading-relaxed">
+                        Graduación alcohólica ligera y balanceada de 4,5° GL para saborear sin perder la ligereza y el sabor de la buena malta.
+                    </p>
+                </div>
+
+                <div class="glass-panel p-5 rounded-3xl border border-sangotay-border text-center space-y-3">
+                    <div class="w-12 h-12 mx-auto rounded-full bg-andes-sky/20 text-andes-sky flex items-center justify-center text-xl font-bold">
+                        🌿
+                    </div>
+                    <h3 class="font-serif font-bold text-lg text-sangotay-cream">Entorno Valle del Huasco</h3>
+                    <p class="text-xs text-sangotay-muted leading-relaxed">
+                        Elaborada para maridar con la gastronomía regional, asados, tardes de piscina y turismo rural en Alto del Carmen.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION — ELABORACIÓN Y CALIDAD -->
+    <section id="elaboracion" class="py-24 bg-sangotay-card/50 relative border-y border-sangotay-border/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-terracota uppercase tracking-widest text-xs font-bold block mb-2">Proceso Artesanal</span>
+                <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-sangotay-cream">
+                    Elaboración y <span class="text-gradient-terracota">Calidad</span>
+                </h2>
+                <p class="text-sangotay-muted text-base mt-4 font-light">
+                    Búsqueda constante de excelencia. Un proceso artesanal estructurado para garantizar sabores equilibrados en cada botella y barril.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Step 01 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-amber-gold/40 block mb-2">01</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Selección de Malta</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Escogemos ingredientes de primera calidad para asegurar la base idónea de nuestras recetas Golden y Scottish.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-amber-gold font-semibold uppercase tracking-wider">
+                        Atención a la materia prima
+                    </div>
+                </div>
+
+                <!-- Step 02 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-terracota/40 block mb-2">02</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Maceración y Cocción</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Utilizamos agua pura de precordillera y respetamos los tiempos artesanales necesarios para consolidar el carácter deseado.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-terracota-light font-semibold uppercase tracking-wider">
+                        Paciencia cervecera
+                    </div>
+                </div>
+
+                <!-- Step 03 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-amber-gold/40 block mb-2">03</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Fermentación Cuidadosa</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Control constante de temperatura durante la maduración para lograr estabilidad, cuerpo y aroma limpios.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-amber-gold font-semibold uppercase tracking-wider">
+                        Supervisión de calidad
+                    </div>
+                </div>
+
+                <!-- Step 04 -->
+                <div class="glass-panel p-6 rounded-3xl border border-sangotay-border relative flex flex-col justify-between">
+                    <div>
+                        <span class="font-editorial text-4xl font-bold text-terracota/40 block mb-2">04</span>
+                        <h3 class="font-editorial text-xl font-bold text-sangotay-cream mb-2">Envasado y Schop</h3>
+                        <p class="text-sangotay-muted text-xs leading-relaxed">
+                            Cerveza fresca envasada en botellas y barriles lista para ser disfrutada con la impronta del Huasco Alto.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-sangotay-border/40 text-[11px] text-terracota-light font-semibold uppercase tracking-wider">
+                        Resultado final
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quote Note -->
+            <div class="mt-12 text-center text-sm text-sangotay-muted font-light italic">
+                “Paredes de montaña, sol brillante y dedicación en cada lote.”
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION — EL VALLE DEL HUASCO -->
+    <section id="valle" class="py-24 relative overflow-hidden">
+        
+        <!-- Background Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1600&auto=format&fit=crop" 
+                 alt="Valle del Huasco panorama" 
+                 class="w-full h-full object-cover opacity-25 filter blur-sm">
+            <div class="absolute inset-0 bg-gradient-to-t from-sangotay-bg via-sangotay-bg/80 to-sangotay-bg"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-amber-gold font-semibold text-xs tracking-widest uppercase">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>El Origen de Nuestra Cervecera</span>
+                    </div>
+
+                    <h2 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-sangotay-cream leading-tight">
+                        Alto del Carmen: donde nace la <br>
+                        <span class="text-gradient-amber">cerveza del Huasco Alto</span>
+                    </h2>
+
+                    <p class="text-sangotay-muted text-base sm:text-lg leading-relaxed font-light">
+                        Enclavados en la precordillera de Atacama, el Valle del Huasco combina la pureza del deshielo andino, la calidez de su gente y un microclima privileged. Cervecería Sangotay nace de este encuentro entre naturaleza fértil y tradición artesanal.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="p-4 rounded-2xl bg-sangotay-card/80 border border-sangotay-border">
+                            <h4 class="font-serif font-bold text-amber-gold text-lg mb-1">Identidad de Atacama</h4>
+                            <p class="text-xs text-sangotay-muted">Aporte al turismo y a la diversidad de sabores locales del valle.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-sangotay-card/80 border border-sangotay-border">
+                            <h4 class="font-serif font-bold text-terracota-light text-lg mb-1">Producción Local</h4>
+                            <p class="text-xs text-sangotay-muted">Cerveza hecha a escala justa, priorizando sabor y frescura.</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="https://wa.me/56937194829?text=Hola,%20quisiera%20conocer%20m%C3%A1s%20de%20Cervecer%C3%ADa%20Sangotay%20del%20Valle%20del%20Huasco." 
+                           target="_blank"
+                           class="inline-flex items-center gap-3 bg-gradient-to-r from-amber-gold to-terracota text-sangotay-bg font-bold px-7 py-3.5 rounded-full shadow-lg hover:shadow-amber-gold/20 transition-all">
+                            <span>Escribir por WhatsApp</span>
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Visual Showcase Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-sm sm:max-w-md">
+                        <div class="aspect-square rounded-3xl overflow-hidden border border-amber-gold/30 shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800&auto=format&fit=crop" 
+                                 alt="Detalle paisaje Alto del Carmen Valle del Huasco" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <!-- Floating Badge -->
+                        <div class="absolute -bottom-6 -left-6 glass-panel p-5 rounded-2xl border border-amber-gold/40 max-w-xs shadow-2xl">
+                            <p class="text-xs font-serif italic text-sangotay-cream">
+                                “Cada sorbo conecta con la fuerza del Cacique y el espíritu artesanal de Alto del Carmen.”
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION — CTA FINAL -->
+    <section class="py-24 relative bg-gradient-to-b from-sangotay-bg via-sangotay-card to-sangotay-bg border-t border-sangotay-border/50">
+        <!-- Glow Orbs -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-terracota/20 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-8">
+            
+            <div class="w-16 h-16 mx-auto rounded-full bg-amber-gold/20 text-amber-gold flex items-center justify-center text-3xl border border-amber-gold/40 shadow-xl">
+                🍺
+            </div>
+
+            <h2 class="font-editorial text-3xl sm:text-5xl lg:text-6xl font-bold text-sangotay-cream leading-tight">
+                Probaste la belleza del Valle. <br>
+                <span class="text-gradient-amber">Ahora prueba su cerveza.</span>
+            </h2>
+
+            <p class="text-sangotay-muted text-base sm:text-xl font-light max-w-2xl mx-auto">
+                Escríbenos para comprar botellas, agendar barriles de schop o llevar nuestra barra itinerante a tu evento en Alto del Carmen y el Valle del Huasco.
+            </p>
+
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20Sangotay%20y%20consultar%20por%20sus%20cervezas." 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="w-full sm:w-auto bg-gradient-to-r from-amber-gold via-terracota to-terracota-dark text-sangotay-bg hover:text-white font-bold text-lg px-9 py-4 rounded-full shadow-2xl hover:shadow-amber-gold/30 transition-all duration-300 transform hover:-translate-y-1 flex items-center justify-center gap-3 border border-amber-gold/50">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>Contactar por WhatsApp (+56 9 3719 4829)</span>
+                </a>
+            </div>
+
+            <p class="text-xs text-sangotay-muted tracking-wider uppercase pt-2">
+                Respuesta directa • Alto del Carmen, Atacama, Chile
+            </p>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-sangotay-bg border-t border-sangotay-border py-12 text-sm text-sangotay-muted">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-8 border-b border-sangotay-border/50">
+                
+                <!-- Brand Info -->
+                <div class="md:col-span-5 space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-amber-gold flex items-center justify-center text-sangotay-bg font-bold text-sm">
+                            <i class="fa-solid fa-beer-mug-empty"></i>
+                        </div>
+                        <span class="font-editorial text-xl font-bold text-sangotay-cream">Cervecería Sangotay</span>
+                    </div>
+                    <p class="text-xs text-sangotay-muted leading-relaxed max-w-sm">
+                        En honor al Cacique Sangotay: Cerveza artesanal elaborada con pasión, agua de cordillera e identidad propia en Alto del Carmen, Valle del Huasco.
+                    </p>
+                    <p class="text-xs text-amber-gold/80 flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Alto del Carmen • Huasco Alto, Región de Atacama, Chile</span>
+                    </p>
+                </div>
+
+                <!-- Navigation Quick Links -->
+                <div class="md:col-span-4 space-y-2 text-xs">
+                    <p class="text-sangotay-cream font-semibold uppercase tracking-wider mb-2">Navegación</p>
+                    <div class="flex flex-wrap gap-x-6 gap-y-2">
+                        <a href="#hero" class="hover:text-amber-gold transition-colors">Inicio</a>
+                        <a href="#emblema" class="hover:text-amber-gold transition-colors">El Emblema</a>
+                        <a href="#cervezas" class="hover:text-amber-gold transition-colors">Variedades</a>
+                        <a href="#eventos" class="hover:text-amber-gold transition-colors">Barra Móvil</a>
+                        <a href="#elaboracion" class="hover:text-amber-gold transition-colors">Calidad</a>
+                        <a href="#valle" class="hover:text-amber-gold transition-colors">El Valle</a>
+                    </div>
+                </div>
+
+                <!-- Contact & Social Media Direct Links -->
+                <div class="md:col-span-3 flex flex-col items-start md:items-end space-y-3">
+                    <a href="https://wa.me/56937194829?text=Hola,%20contacto%20desde%20la%20p%C3%A1gina%20web%20de%20Cervecer%C3%ADa%20Sangotay." 
+                       target="_blank"
+                       class="inline-flex items-center gap-2 text-sangotay-cream bg-sangotay-card border border-sangotay-border hover:border-amber-gold px-4 py-2.5 rounded-full text-xs font-semibold transition-colors shadow-md">
+                        <i class="fa-brands fa-whatsapp text-amber-gold text-base"></i>
+                        <span>+56 9 3719 4829</span>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/sangotay_cerveceria" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 text-xs text-amber-gold hover:text-amber-glow transition-colors">
+                        <i class="fa-brands fa-instagram text-base"></i>
+                        <span>@sangotay_cerveceria</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Copyright Notice -->
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-sangotay-muted/70 gap-4">
+                <p>© Cervecería Sangotay. Todos los derechos reservados.</p>
+                <p class="text-[11px]">Alto del Carmen • Huasco Alto, Atacama • Cerveza Artesanal Chilenas</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING MOBILE WHATSAPP BUTTON (ALWAYS ACCESSIBLE) -->
+    <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3">
+        
+        <!-- Tooltip Badge -->
+        <div class="hidden sm:flex glass-panel px-3 py-1.5 rounded-full text-xs font-medium text-sangotay-cream border border-amber-gold/30 shadow-xl items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span>¿Consultas? Escríbenos por WhatsApp</span>
+        </div>
+
+        <a href="https://wa.me/56937194829?text=Hola,%20quiero%20conocer%20las%20cervezas%20de%20Sangotay%20y%20consultar%20disponibilidad." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Contactar por WhatsApp"
+           class="relative group w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white flex items-center justify-center text-2xl shadow-2xl transition-all duration-300 transform hover:scale-110">
+            
+            <!-- Pulse Effect -->
+            <span class="absolute inset-0 rounded-full bg-emerald-500 animate-pulse-ring -z-10"></span>
+            
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Mobile Menu Toggle Logic
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+            if (menuBtn && mobileMenu) {
+                menuBtn.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+
+                mobileLinks.forEach(link => {
+                    link.addEventListener('click', () => {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+
+            // Header Background Blur Change on Scroll
+            const header = document.getElementById('main-header');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('py-2');
+                    header.classList.remove('py-4');
+                } else {
+                    header.classList.add('py-4');
+                    header.classList.remove('py-2');
+                }
+            });
+
+            // Gallery Category Filtering Logic
+            const tabs = document.querySelectorAll('.gallery-tab');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => {
+                        t.classList.remove('active', 'bg-amber-gold', 'text-sangotay-bg');
+                        t.classList.add('glass-panel', 'text-sangotay-cream');
+                    });
+                    this.classList.add('active', 'bg-amber-gold', 'text-sangotay-bg');
+                    this.classList.remove('glass-panel', 'text-sangotay-cream');
+
+                    const filter = this.getAttribute('data-filter');
+
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Smooth Scroll Adjustment for Fixed Header
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        e.preventDefault();
+                        const headerOffset = 90;
+                        const elementPosition = targetElement.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: "smooth"
+                        });
+                    }
+                });
+            });
+        });
+
+        // Lightbox Functions
+        function openLightbox(imgSrc, title, desc) {
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            const titleEl = document.getElementById('lightbox-title');
+            const descEl = document.getElementById('lightbox-desc');
+
+            img.src = imgSrc;
+            titleEl.textContent = title;
+            descEl.textContent = desc;
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    </script>
+</body>
+</html>
